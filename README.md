@@ -1,11 +1,30 @@
-# parvezmd2008
+# Hi, I'm Parvez Ashraf
 
-I build practical tools for planning, file integrity, and automation. I also use GitHub to document architecture ideas and track my C++ practice.
+**Cybersecurity-focused developer · Full-stack projects · Python, Java, C++ and SQL**
+
+I build practical security and automation tools, document software architecture, and practice algorithms. My focus is on working applications with clear documentation, reproducible tests, and security-conscious engineering.
+
+## Featured project — Personal Attack Surface Guardian
+
+A local-first cybersecurity desktop workspace for authorized domain inventory, DNS ownership verification, DNS change tracking, encrypted workspaces, security tasks and the Nova assistant.
+
+- **Stack:** Python, SQLite, HTML, CSS, vanilla JavaScript
+- **Security:** salted password verification, hashed session tokens, browser-side workspace encryption, validation and rate limiting
+- **Quality:** automated backend and frontend integration tests, security documentation, and dedicated Windows launch instructions
+
+[Explore Guardian](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian) · [Download Windows source ZIP](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/archive/refs/heads/main.zip) · [Windows releases](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases)
+
+## Current focus
+
+- Defensive cybersecurity and personal attack-surface management
+- Full-stack application development, local-first storage and authentication
+- Problem solving and data structures
 
 ## Applications and tools
 
 | Project | What it does |
 | --- | --- |
+| [Personal Attack Surface Guardian](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian) | Local domain monitoring, encrypted workspace, security tasks and desktop launcher. |
 | [Calibra](https://github.com/parvezmd2008/Calibra) | Sprint estimates that improve with task history. Includes a runnable demo, walkthrough, and tests. |
 | [FileGuard](https://github.com/parvezmd2008/FileGuard) | A Windows desktop app that checks what changed in your files and keeps local history. |
 | [ArtifactFactory](https://github.com/parvezmd2008/ArtifactFactory) | Generates Word reports, Excel dashboards, PowerPoint slides, and charts from JSON. |
