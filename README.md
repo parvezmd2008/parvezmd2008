@@ -14,6 +14,9 @@ A local-first cybersecurity desktop workspace for authorized domain inventory, D
 
 [Explore Guardian](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian) · [**Download Windows x64 (Python bundled)**](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases/download/v1.0.0/Guardian-Windows-x64.zip) · [Source ZIP](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/archive/refs/heads/main.zip) · [Windows releases](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases)
 
+> [!WARNING]
+> **Independent GitHub release — not Microsoft Store certified.** Guardian's portable Windows executable is unsigned and may trigger SmartScreen. Verify the [official release checksum](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases/tag/v1.0.0) before running; see the [Windows installation guide](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/blob/main/windows/README.md). Do not disable Windows security protections.
+
 ## Current focus
 
 - Defensive cybersecurity and personal attack-surface management
