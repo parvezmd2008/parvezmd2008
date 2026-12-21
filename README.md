@@ -12,7 +12,7 @@ A local-first cybersecurity desktop workspace for authorized domain inventory, D
 - **Security:** salted password verification, hashed session tokens, browser-side workspace encryption, validation and rate limiting
 - **Quality:** automated backend and frontend integration tests, security documentation, and dedicated Windows launch instructions
 
-[Explore Guardian](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian) · [Download Windows source ZIP](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/archive/refs/heads/main.zip) · [Windows releases](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases)
+[Explore Guardian](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian) · [**Download Windows x64 (Python bundled)**](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases/download/v1.0.0/Guardian-Windows-x64.zip) · [Source ZIP](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/archive/refs/heads/main.zip) · [Windows releases](https://github.com/parvezmd2008/Personal-Attack-Surface-Guardian/releases)
 
 ## Current focus
 
